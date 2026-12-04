@@ -32,7 +32,9 @@ on:
         default: "development"
         type: choice
         options:
-          - ""
+          - integration
+          - production
+          - staging
 
 env:
   # Assuming chart version matches core image tag
