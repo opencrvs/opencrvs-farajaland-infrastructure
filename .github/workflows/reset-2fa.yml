@@ -13,13 +13,15 @@ on:
         default: "development"
         required: true
         options:
-          - ""
+          - integration
+          - demo
 
 permissions:
   contents: read
 
 env:
   RESET_USER: ${{ inputs.user }}
+
 
 jobs:
   approve:
