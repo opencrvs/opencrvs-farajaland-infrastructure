@@ -34,10 +34,11 @@ mosip_api:
       - MOSIP_PACKET_AUTH_CLIENT_SECRET
       - MOSIP_WEBSUB_AUTH_CLIENT_SECRET
       - MOSIP_WEBSUB_SECRET
-      # The OpenCRVS system client that confirms registrations.
-      # It must have the record.action.accept and record.read scopes.
-      - OPENCRVS_CLIENT_ID
-      - OPENCRVS_CLIENT_SECRET
+    # The OpenCRVS system client that confirms registrations. The country config
+    # registers it with the same credentials.
+    mosip-integration:
+      - MOSIP_INTEGRATION_CLIENT_ID:OPENCRVS_CLIENT_ID
+      - MOSIP_INTEGRATION_CLIENT_SECRET:OPENCRVS_CLIENT_SECRET
 
 mosip_mock:
   enabled: false
