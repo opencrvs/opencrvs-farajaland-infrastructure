@@ -17,6 +17,8 @@ countryconfig:
   env:
     OPENID_PROVIDER_CLAIMS: name,family_name,given_name,middle_name,birthdate,address
     OPENID_PROVIDER_CLIENT_ID: mock-client_id
+    OPENCRVS_CLIENT_ID: 5f10f0e9-dafa-48d6-b5e6-551809efa0ab
+    OPENCRVS_CLIENT_SECRET: 7514fe5f-6401-429b-8ac3-1f1c3dc40359
     ESIGNET_REDIRECT_URL: https://esignet-mock.farajaland-staging.opencrvs.org/authorize
     MOSIP_API_USERINFO_URL: https://mosip-api.farajaland-staging.opencrvs.org/esignet/get-oidp-user-info
     VERIFIABLE_CREDENTIALS_SDJWT_ISSUE_URL: https://proxy.issuer.opencrvs.dev/openid4vc/sdjwt/issue

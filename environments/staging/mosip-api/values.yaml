@@ -10,5 +10,5 @@ mosip_mock:
 
 mosip_api:
   env:
-    OPENCRVS_CLIENT_ID:               5f10f0e9-dafa-48d6-b5e6-551809efa0ab
-    OPENCRVS_CLIENT_SECRET:           7514fe5f-6401-429b-8ac3-1f1c3dc40359
+    OPENCRVS_CLIENT_ID: 5f10f0e9-dafa-48d6-b5e6-551809efa0ab
+    OPENCRVS_CLIENT_SECRET: 7514fe5f-6401-429b-8ac3-1f1c3dc40359
