@@ -7,3 +7,11 @@ mosip_mock:
   secrets:
     mosip-mock-config:
       - ALERT_EMAIL
+
+mosip_api:
+  secrets:
+    # The OpenCRVS system client that confirms registrations. The country config
+    # registers it with the same credentials.
+    mosip-integration:
+      - MOSIP_INTEGRATION_CLIENT_ID:OPENCRVS_CLIENT_ID
+      - MOSIP_INTEGRATION_CLIENT_SECRET:OPENCRVS_CLIENT_SECRET
