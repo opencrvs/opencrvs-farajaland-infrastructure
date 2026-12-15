@@ -75,6 +75,9 @@ countryconfig:
       - SMTP_PORT
       - SMTP_SECURE
       - SMTP_USERNAME
+    mosip-integration:
+      - MOSIP_INTEGRATION_CLIENT_ID
+      - MOSIP_INTEGRATION_CLIENT_SECRET
 
 dashboards:
   use_default_credentials: false
