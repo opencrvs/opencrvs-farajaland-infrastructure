@@ -2,3 +2,9 @@
 # Use this file to customize helm chart behavior
 # Please make sure your custom changes doesn't conflict with values.yaml
 ##################################################################################
+
+countryconfig:
+  secrets:
+    mosip-integration:
+      - MOSIP_INTEGRATION_CLIENT_ID
+      - MOSIP_INTEGRATION_CLIENT_SECRET
