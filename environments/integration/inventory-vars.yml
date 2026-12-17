@@ -1,0 +1,4 @@
+# TEMPORARY: forces certificate renewal for testing opencrvs/opencrvs-core#14555.
+# The integration certificates have ~152 days left, the default threshold is 90.
+# Remove this file after the test.
+kube_certs_renew_before_days: 200
