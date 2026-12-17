@@ -2,7 +2,15 @@
 
 ## 2.1.5
 
+### Improvements
+
+- Add an alert when a server needs a restart
+
 ## 2.1.4
+
+### Bug fixes
+
+- The repository now uses pnpm throughout. `package.json` already required pnpm, so `yarn` and `yarn environment:init` failed, but the repository still shipped a `yarn.lock` and the docs said to use yarn. `yarn.lock` is replaced by `pnpm-lock.yaml` with the same dependency versions, and the docs now say `pnpm install` and `pnpm environment:init`.
 
 ## 2.1.3
 
