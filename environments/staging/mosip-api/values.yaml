@@ -9,6 +9,10 @@ mosip_mock:
       - ALERT_EMAIL
 
 mosip_api:
+  image:
+    # Has the fix for death registrations (opencrvs-core PR 14856).
+    # Remove when the chart installs v2.1.6 images.
+    tag: "aa2c6e7"
   secrets:
     # The OpenCRVS system client that confirms registrations. The country config
     # registers it with the same credentials.
