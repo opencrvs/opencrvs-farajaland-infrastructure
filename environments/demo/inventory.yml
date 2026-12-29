@@ -92,7 +92,7 @@ all:
         ssh_keys:
           - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEEtz5M5hYKcUehDiCm84BplV+3t1ex8DPjIsMtQEWGv
         state: present
-        role: operator
+        role: admin
   children:
     master:
       hosts:
